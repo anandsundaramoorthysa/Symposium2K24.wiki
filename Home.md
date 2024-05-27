@@ -1,5 +1,38 @@
-Welcome to the Symposium 2K24 Wiki!
+**Welcome to the Symposium 2K24 Webpage Project Wiki!**
 
-Hello everyone,
+**Project Overview:**
 
-For my department’s Symposium 2K24 event, we needed a website. So, I developed one using HTML, CSS, JavaScript, and Bootstrap. Unfortunately, the event did not happen. However, I have hosted the website using Vercel. If you would like to view the webpage, please use the following link: 👉 [Symposium 2K24](https://symposium2k24.vercel.app/).
+In November and December 2023, I developed a comprehensive web page for the Computer Science Department Symposium 2K24 at Loyola College, Mettala. This project, though ultimately canceled, was a significant learning experience and an opportunity to apply my web development skills.
+
+**Project Details:**
+
+- **Time Frame:** November 2023 - December 2023
+- **Affiliation:** Loyola College, Mettala, Department of Computer Science
+- **Objective:** Create a webpage to showcase event details, contact information, and other relevant information for the Symposium 2K24
+- **Technologies Used:** HTML, CSS, JavaScript, Bootstrap
+- **Outcome:** Despite the event's cancellation, the project served as a valuable exercise in web development
+- **Hosting:** The project is hosted on Vercel
+- **Live Demo:** [Symposium 2K24 Webpage](https://symposium2k24.vercel.app/)
+
+**Key Features:**
+
+- **Events Section:** Detailed information about various events planned for the symposium
+- **Contact Section:** Contact details for the event coordinators
+- **Responsive Design:** The webpage is designed to be responsive and user-friendly, with optimal viewing on desktop
+
+**Getting Started:**
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/a1n13a1n13d4/Symposium2K24.git
+   ```
+
+2. **Navigate to the project directory:**
+   ```bash
+   cd Symposium2K24-webpage
+   ```
+
+3. **Open `index.html` in your browser to view the project locally.**
+
+**Contributions:**
+Feel free to open issues or pull requests if you'd like to contribute or suggest improvements.
