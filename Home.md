@@ -29,7 +29,7 @@ In November and December 2023, I developed a comprehensive web page for the Comp
 
 2. **Navigate to the project directory:**
    ```bash
-   cd Symposium2K24-webpage
+   cd Symposium2K24
    ```
 
 3. **Open `index.html` in your browser to view the project locally.**
