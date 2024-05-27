@@ -2,7 +2,7 @@
 
 **Project Overview:**
 
-In November and December 2023, I developed a comprehensive web page for the Computer Science Department Symposium 2K24 at Loyola College, Mettala. This project, though ultimately canceled, was a significant learning experience and an opportunity to apply my web development skills.
+In November and December 2023, I developed a comprehensive web page for the Computer Science Department Symposium 2K24 at Loyola College, Mettala. This project, though ultimately canceled. But, which gives a significant learning experience and an opportunity to apply my web development skills.
 
 **Project Details:**
 
