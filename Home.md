@@ -2,7 +2,7 @@
 
 **Project Overview:**
 
-In November and December 2023, I developed a comprehensive web page for the Computer Science Department Symposium 2K24 at Loyola College, Mettala. This project, though ultimately canceled. But, which gives a significant learning experience and an opportunity to apply my web development skills.
+In November and December 2023, I developed a comprehensive web page for the Computer Science Department Symposium 2K24 at Loyola College, Mettala. This project, though ultimately canceled, provided a significant learning experience and an opportunity to apply my web development skills.
 
 **Project Details:**
 
@@ -35,4 +35,5 @@ In November and December 2023, I developed a comprehensive web page for the Comp
 3. **Open `index.html` in your browser to view the project locally.**
 
 **Contributions:**
-Feel free to open issues or pull requests if you'd like to contribute or suggest improvements.
+
+Feel free to open issues or pull requests if you'd like to contribute or suggest improvements. This project is open source and licensed under the MIT License. See the [LICENSE](https://github.com/a1n13a1n13d4/Symposium2K24/blob/main/LICENSE) file for more details.
