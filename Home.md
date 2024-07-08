@@ -10,15 +10,15 @@ In November and December 2023, I developed a comprehensive web page for the Comp
 - **Affiliation:** Loyola College, Mettala, Department of Computer Science
 - **Objective:** Create a webpage to showcase event details, contact information, and other relevant information for the Symposium 2K24
 - **Technologies Used:** HTML, CSS, JavaScript, Bootstrap
-- **Outcome:** Despite the event's cancellation, the project served as a valuable exercise in web development
-- **Hosting:** The project is hosted on Vercel
+- **Outcome:** Despite the event's cancellation, the project served as a valuable exercise in web development.
+- **Hosting:** The project is hosted on Vercel.
 - **Live Demo:** [Symposium 2K24 Webpage](https://symposium2k24.vercel.app/)
 
 **Key Features:**
 
-- **Events Section:** Detailed information about various events planned for the symposium
-- **Contact Section:** Contact details for the event coordinators
-- **Responsive Design:** The webpage is designed to be responsive and user-friendly, with optimal viewing on desktop
+- **Events Section:** Detailed information about various events planned for the symposium.
+- **Contact Section:** Contact details for the event coordinators.
+- **Responsive Design:** The webpage is designed to be responsive and user-friendly, optimized for desktop viewing.
 
 **Getting Started:**
 
