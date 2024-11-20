@@ -12,7 +12,7 @@ In November and December 2023, I developed a comprehensive web page for the Comp
 - **Technologies Used:** HTML, CSS, JavaScript, Bootstrap
 - **Outcome:** Despite the event's cancellation, the project served as a valuable exercise in web development.
 - **Hosting:** The project is hosted on Vercel.
-- **Live Demo:** [Symposium 2K24 Webpage](https://symposium2k24.vercel.app/)
+- **Live Demo:** [Symposium 2K24 Webpage](https://sa-symposium2k24.vercel.app/)
 
 **Key Features:**
 
@@ -24,7 +24,7 @@ In November and December 2023, I developed a comprehensive web page for the Comp
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/a1n13a1n13d4/Symposium2K24.git
+   git clone https://github.com/anandsundaramoorthysa/Symposium2K24.git
    ```
 
 2. **Navigate to the project directory:**
@@ -36,4 +36,4 @@ In November and December 2023, I developed a comprehensive web page for the Comp
 
 **Contributions:**
 
-Feel free to open issues or pull requests if you'd like to contribute or suggest improvements. This project is open source and licensed under the MIT License. See the [LICENSE](https://github.com/a1n13a1n13d4/Symposium2K24/blob/main/LICENSE) file for more details.
+Feel free to open issues or pull requests if you'd like to contribute or suggest improvements. This project is open source and licensed under the MIT License. See the [LICENSE](https://github.com/anandsundaramoorthysa/Symposium2K24/blob/main/LICENSE) file for more details.
